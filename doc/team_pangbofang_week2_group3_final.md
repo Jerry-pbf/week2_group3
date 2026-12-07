@@ -3,7 +3,7 @@
 - 操作系统：Ubuntu 20.04
 - ROS 版本：Noetic
 - 开发工具：VSCode、g++、python3、git
-
+My github address is https://github.com/Jerry-pbf/week2_group3
 ## 二、实验目的
 1. 掌握 Linux 常用文件、搜索、软件安装、进程管理命令。
 2. 熟悉 Python 基础输入输出与简单运算。

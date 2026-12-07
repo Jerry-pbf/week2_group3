@@ -1,7 +1,7 @@
 # Week2 实验草稿
 ## 实验环境
 Ubuntu 20.04，ROS Noetic
-
+My github address is https://github.com/Jerry-pbf/week2_group3
 ## 任务1 Linux 基础命令
 完成文件创建、重命名、删除、grep 搜索、apt 安装、ps/kill 进程操作，截图保存在 image。
 ![文件操作](image/1-1.png)
